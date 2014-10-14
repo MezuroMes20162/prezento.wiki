@@ -1,1 +1,1 @@
-Welcome to the mezuro-standalone wiki!
+Welcome to the Prezento wiki!
