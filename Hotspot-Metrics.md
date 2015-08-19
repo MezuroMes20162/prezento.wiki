@@ -36,7 +36,7 @@ In summary we have:
 
 # Requisites
 
-Looking to this output, we can get the following requisites for a HotspotResult that may support Flay and other similar metrics:
+Looking to this output, we can get the following requisites that are not yet supported:
 
 * Additional attributes
   * line
@@ -45,11 +45,21 @@ Looking to this output, we can get the following requisites for a HotspotResult 
 
 # First solution
 
-We segregate this kind of metric from the remaining into two separate sets that produce two different grades which then are aggregated for a final project grade.
+We segregate this kind of metric from the remaining into two separate sets which are illustrated below:
 
-![Imgur](http://i.imgur.com/X8RTtqa.png?1)
+![Hotspot UML and ER](http://i.imgur.com/X8RTtqa.png?1)
 
-# Future Features
+MetricResult becomes a superclass which are extended by:
+* `TreeResult` which keeps the default behaviour from `MetricResult` that already exists
+* `HotspotResult`
+
+## Pros and Cons
+
+## Side effects
+
+# Future features
+
+There are some features that are desired but we will leave them out for now:
 
 * Store the hotspot code regions, not just the lines
 * Give grades for hotspot metrics
