@@ -6,4 +6,4 @@ There are some metrics, like code similarity, that are not defined for every fil
 
 We segregate this kind of metric from the remaining into two separate sets that produce two different grades which then are aggregated for a final project grade.
 
-![UML and ER](http://imgur.com/X8RTtqa)
+![Imgur](http://i.imgur.com/X8RTtqa.png?1)
