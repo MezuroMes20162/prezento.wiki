@@ -4,7 +4,7 @@ There are some metrics, like code similarity, that are not defined for every fil
 
 # Example
 
-One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which points out code duplications in Ruby. Its YAML output from MetricFu is for example:
+One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which points out code duplications in Ruby. Its YAML output from MetricFu is example:
 
 ```yaml
 :flay:
@@ -24,8 +24,18 @@ One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which p
       :line: '41'
 ```
 
+# Requisites
+
+Looking to this output, we can get the following requisites for a HotspotResult that may support Flay and other metrics.
+
+* 
+
 # First solution
 
 We segregate this kind of metric from the remaining into two separate sets that produce two different grades which then are aggregated for a final project grade.
+
+# Future Features
+
+
 
 ![Imgur](http://i.imgur.com/X8RTtqa.png?1)
