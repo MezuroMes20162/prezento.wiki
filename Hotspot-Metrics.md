@@ -51,11 +51,25 @@ We segregate this kind of metric from the remaining into two separate sets which
 
 MetricResult becomes a superclass which are extended by:
 * `TreeResult` which keeps the default behaviour from `MetricResult` that already exists
-* `HotspotResult`
+* `HotspotResult` which will hold the new attributes `line` (a integer) and `message` (a text)
+
+In order to represent the relations between HotspotResults there will be a associative class `RelatedHotspotResults` which is a n by n relation under the relational model.
+
+With this, we are not going to aggregate or interpret `HotspotResults`. They are just holding the necessary information for listing them.
 
 ## Pros and Cons
 
+This solution is *nice* in the way it keeps using the already existing implementations from `ModuleResult` and `MetricResult` while still gives the flexibility for future adaptations that may be necessary in order to support different metrics.
+
+On the other hand, the `RelatedHotspotResults` has `n^2` complexity in space and the search complexity may be high as well.
+
 ## Side effects
+
+This solution, focused on the KalibroProcessor side, leads to additional adaptations that may be necessary for KalibroClient: `HotspotMetric`.
+
+And for KalibroConfiguration: `HotspotMetricConfiguration`.
+
+The main reason of those is to have a explicit way to tell which metrics can be used by compound ones and which ones should not receive `Ranges`, `ReadingGroups` and `Readings`.
 
 # Future features
 
