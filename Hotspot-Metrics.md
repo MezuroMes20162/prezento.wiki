@@ -43,6 +43,10 @@ Looking to this output, we can get the following requisites that are not yet sup
   * message
 * One result may relate to another
 
+Some warnings:
+
+* One file may have many relations to other files and to itself.
+
 # First solution
 
 We segregate this kind of metric from the remaining into two separate sets which are illustrated below:
