@@ -24,6 +24,16 @@ One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which p
       :line: '41'
 ```
 
+In summary we have:
+
+* A list of `reasons`
+  * The `reason` attribute contains a message about the issue
+    * The message may say if the duplication is a similarity or identically where the first one is not so severe as the first one.
+    * A mass value that is a numerical quantification of the duplication severity
+  * Each reason has the `matches` attribute which is a list
+    * file `name`
+    * `line`
+
 # Requisites
 
 Looking to this output, we can get the following requisites for a HotspotResult that may support Flay and other similar metrics:
@@ -40,3 +50,6 @@ We segregate this kind of metric from the remaining into two separate sets that 
 ![Imgur](http://i.imgur.com/X8RTtqa.png?1)
 
 # Future Features
+
+* Store the hotspot code regions, not just the lines
+* Give grades for hotspot metrics
