@@ -34,8 +34,6 @@ Looking to this output, we can get the following requisites for a HotspotResult 
 
 We segregate this kind of metric from the remaining into two separate sets that produce two different grades which then are aggregated for a final project grade.
 
-# Future Features
-
-
-
 ![Imgur](http://i.imgur.com/X8RTtqa.png?1)
+
+# Future Features
