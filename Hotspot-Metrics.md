@@ -4,3 +4,5 @@ There are some metrics, like code similarity, that are not defined for every fil
 
 # First solution
 
+We segregate this kind of metric from the remaining into two separate sets that produce two different grades which then are aggregated for a final project grade.
+
