@@ -26,9 +26,12 @@ One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which p
 
 # Requisites
 
-Looking to this output, we can get the following requisites for a HotspotResult that may support Flay and other metrics.
+Looking to this output, we can get the following requisites for a HotspotResult that may support Flay and other similar metrics:
 
-* 
+* Additional attributes
+  * line
+  * message
+* One result may relate to another
 
 # First solution
 
