@@ -4,7 +4,7 @@ There are some metrics, like code similarity, that are not defined for every fil
 
 # Example
 
-One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which points out code duplications in Ruby. Its YAML output from MetricFu is has the following structure:
+One example of this is the [Flay](http://ruby.sadi.st/Flay.html) metric, which points out code duplications in Ruby. Its YAML output from MetricFu has the following structure:
 
 ```yaml
 :flay:
