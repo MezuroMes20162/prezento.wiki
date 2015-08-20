@@ -29,7 +29,7 @@ In summary we have:
 * A list of `reasons`
   * The `reason` attribute contains a message about the issue
     * The message may say if the duplication has similarities or if it is identical. The first one is not so severe as the second one.
-    * A mass value that is a numerical quantification of the duplication severity
+    * A mass value that is a numerical quantification of the duplication severity.
   * Each reason has the `matches` attribute which is a list
     * file `name`
     * `line`
