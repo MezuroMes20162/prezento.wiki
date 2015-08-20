@@ -81,3 +81,4 @@ There are some features that are desired but we will leave them out for now:
 
 * Store the hotspot code regions, not just the lines
 * Give grades for hotspot metrics
+* In some way, combine the hostpot grade with the tree result grade to calculate the repository's global grade
