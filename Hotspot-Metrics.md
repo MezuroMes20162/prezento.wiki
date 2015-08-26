@@ -75,6 +75,10 @@ And for KalibroConfiguration: `HotspotMetricConfiguration`.
 
 The main reason of those is to have a explicit way to tell which metrics can be used by compound ones and which ones should not receive `Ranges`, `ReadingGroups` and `Readings`.
 
+## First Solution Review
+
+With further discussion we have considered grouping HotspotResults with a belongs_to relation with RelatedHotspotResults. This way we would no longer have a quadratic number of relations.
+
 # Future features
 
 There are some features that are desired but we will leave them out for now:
