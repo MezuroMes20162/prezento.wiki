@@ -78,6 +78,7 @@ The main reason of those is to have a explicit way to tell which metrics can be 
 ## First Solution Review
 
 With further discussion we have considered grouping HotspotResults with a belongs_to relation with RelatedHotspotResults. This way we would no longer have a quadratic number of relations.
+We would still be able to use the HotspotResults's has_many relation using this Rails feature: [Has Many Through](http://guides.rubyonrails.org/association_basics.html#choosing-between-has-many-through-and-has-and-belongs-to-many)
 
 # Future features
 
