@@ -38,9 +38,9 @@ Notice it uses `drive upload` command. Which needs to get configured by creating
 
 ```
 {
-    "ClientId": "367116221053-7n0vf5akeru7on6o2fjinrecpdoe99eg.apps.googleusercontent.com",
-    "ClientSecret": "1qsNodXNaWq1mQuBjUjmvhoO"
+    "ClientId": "<CLIENT_ID>",
+    "ClientSecret": "<CLIENT_SECRET>"
 }
 ```
 
-* `token.json`
+The `drive` executable will then generate and update a `token.json`.
