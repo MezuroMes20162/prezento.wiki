@@ -31,3 +31,16 @@ fi
 
 exit $ret
 ```
+
+Notice it uses `drive upload` command. Which needs to get configured by creating a folder `.gdrive` at the root user home and placing inside it the following files:
+
+* `config.json` holding the client_id and secret_id for the google account
+
+```
+{
+    "ClientId": "367116221053-7n0vf5akeru7on6o2fjinrecpdoe99eg.apps.googleusercontent.com",
+    "ClientSecret": "1qsNodXNaWq1mQuBjUjmvhoO"
+}
+```
+
+* `token.json`
