@@ -3,7 +3,7 @@
 
 > Garantir que os atributos de um repositório são deletados quando um repositório é deletado
 
-### Alterando os anos do Repositório para um formato dinâmico.
+### Alterando os anos do Repositório para um formato dinâmico - Wilton e Jonnatas
 
 > Refatorando o método "year_options", para um calculo dinâmico com o "DateTime".
 
