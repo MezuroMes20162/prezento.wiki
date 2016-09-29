@@ -2,7 +2,7 @@
 ### Issues #90 e #91 (Marcos e Matheus)
 * Configurar o setup do kalibro configuration
 
-### Issues #366 (Wilton e Leonardo)
+### Issue #366 (Wilton e Leonardo)
 * Remover link da home, adicionar imagem com gravatar do usuário, adicionar flag do idioma
 
 ### Issue #205 (Wilton e Leonardo)
