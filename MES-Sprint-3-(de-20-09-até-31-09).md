@@ -14,4 +14,4 @@ Status: Não concluída/Em andamento
 
  - Jonnatas e Marcos: Cuidar dos PRs #377
 
-Status: Em andamento/não concluída
+Status: Não concluída/Em andamento
