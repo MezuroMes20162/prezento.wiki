@@ -22,11 +22,19 @@ Status: Desenvolvimento feito, faltam os testes.
 ### Cuidar do MR #371 (Marcos e Matheus)
 * MR da issue #312
 
+Status: Merge aceito
+
 ### Cuidar do MR #375 (Marcos e Matheus)
 * MR da issue #361
+
+Status: Merge aberto
 
 ### Cuidar do MR #370 (Wilton e Leonardo)
 * MR da issue #347
 
+Status: Merge aceito
+
 ### Cuidar do MR #376 (Jonnatas e Dylan)
 * MR da issue #367
+
+Status: Merge aceito
