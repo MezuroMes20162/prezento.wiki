@@ -3,3 +3,4 @@
 * Replace webrick by puma on kalibro_configurations (issue #93)
 * Replace webrick by puma on prezento (issue #383)
 * Unique attributes on prezento (issue #244)
+* Count of configurations clone (issue #7)
