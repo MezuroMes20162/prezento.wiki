@@ -7,3 +7,4 @@
 * Count of configurations clone (issue #7 on mezuro/prezento)
 * Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
 * MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
+* Manage pull requests #264 on mezuro/prezento
