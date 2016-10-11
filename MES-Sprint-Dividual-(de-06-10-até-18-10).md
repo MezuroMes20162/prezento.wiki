@@ -1,10 +1,20 @@
 # Backlog
-* Replace webrick by puma on kalibro_processor (issue #235 on mezuro/kalibro_processor)
-* Replace webrick by puma on kalibro_configurations (issue #93 on mezuro/kalibro_configurations)
-* Replace webrick by puma on prezento (issue #383 on mezuro/prezento)
-* Change wrong redirect on back button (issue #384 on mezuro/prezento)
-* Unique attributes on prezento (issue #244 on mezuro/prezento)
-* Count of configurations clone (issue #7 on mezuro/prezento)
-* Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
-* MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
-* Manage pull requests #264 on mezuro/prezento
+1. Replace webrick by puma on kalibro_processor (issue #235 on mezuro/kalibro_processor)
+2. Replace webrick by puma on kalibro_configurations (issue #93 on mezuro/kalibro_configurations)
+3. Replace webrick by puma on prezento (issue #383 on mezuro/prezento)
+4. Change wrong redirect on back button (issue #384 on mezuro/prezento)
+5. Unique attributes on prezento (issue #244 on mezuro/prezento)
+6. Count of configurations clone (issue #7 on mezuro/prezento)
+7. Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
+8. MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
+9. Manage pull requests #264 on mezuro/prezento
+
+# Atribuições
+* Dylan: [8]
+* Wilton: [4]
+* Marcos: [9]
+* Matheus: [7]
+* Jonnatas: [6]
+* Leonardo: [5]
+
+# Status
