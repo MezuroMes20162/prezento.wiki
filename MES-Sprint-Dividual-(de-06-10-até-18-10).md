@@ -4,3 +4,4 @@
 * Replace webrick by puma on prezento (issue #383)
 * Unique attributes on prezento (issue #244)
 * Count of configurations clone (issue #7)
+* Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
