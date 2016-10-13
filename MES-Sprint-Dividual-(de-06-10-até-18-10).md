@@ -18,3 +18,8 @@
 * Leonardo: [5]
 
 # Status
+* Concluídas: [7]
+* Pull Request aberto: [8, 4]
+* Faltam testes: 
+* Ajustes:
+* Em andamento: [5, 6, 9]
