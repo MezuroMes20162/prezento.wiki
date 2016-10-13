@@ -11,15 +11,14 @@
 
 # Atribuições
 * Dylan: [8]
-* Wilton: [4]
-* Marcos: [9]
+* Wilton: [4, 2]
+* Marcos: [9, 1]
 * Matheus: [7]
 * Jonnatas: [6]
 * Leonardo: [5]
 
 # Status
 * Concluídas: [7]
-* Pull Request aberto: [8, 4]
-* Faltam testes: 
-* Ajustes:
-* Em andamento: [5, 6, 9]
+* Pull Request aberto: [8, 4, 2]
+* Faltam testes:
+* Em andamento: [5, 6, 9, 1]
