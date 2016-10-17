@@ -14,8 +14,8 @@
 * Dylan: [8]
 * Wilton: [4, 2]
 * Marcos: [9, 1]
-* Matheus: [7, 10]
-* Jonnatas: [6, ]
+* Matheus: [7]
+* Jônnatas: [6, 10]
 * Leonardo: [5]
 
 # Status
