@@ -1,14 +1,14 @@
 # Backlog
 1. Replace webrick by puma on kalibro_processor (issue #235 on mezuro/kalibro_processor)
 2. Replace webrick by puma on kalibro_configurations (issue #93 on mezuro/kalibro_configurations)
-3. Replace webrick by puma on prezento (issue #383 on mezuro/prezento)
-4. Change wrong redirect on back button (issue #384 on mezuro/prezento)
-5. Unique attributes on prezento (issue #244 on mezuro/prezento)
-6. Count of configurations clone (issue #7 on mezuro/prezento)
+3. Replace webrick by puma on prezento (issue [#383](https://github.com/mezuro/prezento/issues/383) on mezuro/prezento)
+4. Change wrong redirect on back button (issue [#384](https://github.com/mezuro/prezento/issues/384) on mezuro/prezento)
+5. Unique attributes on prezento (issue [#244](https://github.com/mezuro/prezento/issues/244) on mezuro/prezento)
+6. Count of configurations clone (issue [#7](https://github.com/mezuro/prezento/issues/7) on mezuro/prezento)
 7. Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
 8. MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
 9. Manage pull requests #264 on mezuro/prezento
-10. Multiple Attributes for the same resourc (issues #244 on mezuro/prezento)
+10. Multiple Attributes for the same resourc (issues [#244](https://github.com/mezuro/prezento/issues/244) on mezuro/prezento)
 
 # Atribuições
 * Dylan: [8]
