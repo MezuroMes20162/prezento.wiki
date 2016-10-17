@@ -8,13 +8,14 @@
 7. Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
 8. MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
 9. Manage pull requests #264 on mezuro/prezento
+10. Multiple Attributes for the same resourc (issues #244 on mezuro/prezento)
 
 # Atribuições
 * Dylan: [8]
 * Wilton: [4, 2]
 * Marcos: [9, 1]
-* Matheus: [7]
-* Jonnatas: [6]
+* Matheus: [7, 10]
+* Jonnatas: [6, ]
 * Leonardo: [5]
 
 # Status
