@@ -22,5 +22,5 @@
 * Concluídas: [7]
 * Pull Request aberto: [8, 4, 2, 10]
 * Faltam testes:
-* Em andamento: [5, 6, 9, 1, 3]
+* Em andamento: [5, 9, 1, 3]
 * Abortadas: [6]
