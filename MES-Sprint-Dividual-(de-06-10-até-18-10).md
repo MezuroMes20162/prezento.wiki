@@ -7,7 +7,7 @@
 6. Count of configurations clone (issue [#7](https://github.com/mezuro/prezento/issues/7) on mezuro/prezento)
 7. Change Kolekti error throwing class (issue #16 on mezuro/kolekti)
 8. MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
-9. Manage pull requests #264 on mezuro/prezento
+9. Manage pull requests [#264](https://github.com/mezuro/prezento/issues/264) on mezuro/prezento
 10. Multiple Attributes for the same resource (issues [#244](https://github.com/mezuro/prezento/issues/244) on mezuro/prezento)
 
 # Atribuições
