@@ -9,18 +9,19 @@
 8. MemoryPersistenceStrategy should verify duplicate module names (issue #19 on mezuro/kolekti)
 9. Manage pull requests [#264](https://github.com/mezuro/prezento/issues/264) on mezuro/prezento
 10. Multiple Attributes for the same resource (issues [#244](https://github.com/mezuro/prezento/issues/244) on mezuro/prezento)
+11. Refatorar `self.latest` de algumas entidades
 
 # Atribuições
 * Dylan: [8]
 * Wilton: [4, 2]
-* Marcos: [9, 3]
+* Marcos: [9, 3, 11]
 * Matheus: [7, 1]
 * Jônnatas: [6, 10]
 * Leonardo: [5]
 
 # Status
 * Concluídas: [7]
-* Pull Request aberto: [8, 4, 2, 10]
+* Pull Request aberto: [8, 4, 2, 10, 11]
 * Faltam testes:
 * Em andamento: [5, 9, 1, 3]
 * Abortadas: [6]
