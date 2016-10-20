@@ -22,7 +22,7 @@
 
 # Status
 * Concluídas: [7]
-* Pull Request aberto: [8, 4, 2, 10, 11]
+* Pull Request aberto: [8, 4, 2, 10, 11, 1, 3]
 * Faltam testes:
-* Em andamento: [5, 9, 1, 3, 12]
+* Em andamento: [5, 9, 12]
 * Abortadas: [6]
