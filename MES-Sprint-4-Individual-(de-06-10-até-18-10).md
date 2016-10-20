@@ -11,6 +11,8 @@
 10. Multiple Attributes for the same resource (issues [#244](https://github.com/mezuro/prezento/issues/244) on mezuro/prezento)
 11. Refatorar `self.latest` de algumas entidades
 12. Configuration and ReadingGroup ownership models are not used for acceptance tests issue [#42](https://github.com/mezuro/prezento/issues/42)
+13. Nav bar changes suggestions ([#366](https://github.com/mezuro/prezento/issues/366) on mezuro/prezento)
+
 
 # Atribuições
 * Dylan: [8]
@@ -18,11 +20,11 @@
 * Marcos: [9, 3, 11]
 * Matheus: [7, 1]
 * Jônnatas: [6, 10, 12]
-* Leonardo: [5]
+* Leonardo: [5][13]
 
 # Status
 * Concluídas: [7]
 * Pull Request aberto: [8, 4, 2, 10, 11, 1, 3]
 * Faltam testes:
-* Em andamento: [5, 9, 12]
+* Em andamento: [5, 9, 12, 13]
 * Abortadas: [6]
