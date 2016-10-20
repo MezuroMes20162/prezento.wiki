@@ -20,7 +20,7 @@
 * Marcos: [9, 3, 11]
 * Matheus: [7, 1]
 * Jônnatas: [6, 10, 12]
-* Leonardo: [5][13]
+* Leonardo: [5, 13]
 
 # Status
 * Concluídas: [7]
