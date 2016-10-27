@@ -9,3 +9,22 @@ abstraindo o aspecto em um ponto comum
 ## Classe/controller `MetricResultsController`, `TreeMetricResultsController` e `HotspotTreeMetricResultsController`
 3. Analisar se uma refatoração é possível nos métodos `set_metric_result`
 
+# Cenários
+## Método Grande
+Não presente
+
+## Método com muitas bifurcações/fluxos
+Não presente
+
+## Método com muitos parâmetros
+Não presente
+
+## Classe com muitos parâmetros
+Não presente
+
+## Método invejoso
+
+## Método dispersamente acoplado
+
+## Classe pouco coesa
+Não presente
