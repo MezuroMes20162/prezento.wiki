@@ -11,10 +11,10 @@ abstraindo o aspecto em um ponto comum
 
 # Cenários
 ## Método Grande
-Não presente
+1. `base_metric_configurations_controller#set_metric!` (prezento)
 
 ## Método com muitas bifurcações/fluxos
-1. `repositories_controller#notify_push` (prezento)
+2. `repositories_controller#notify_push` (prezento)
 
 ## Método com muitos parâmetros
 Não presente
