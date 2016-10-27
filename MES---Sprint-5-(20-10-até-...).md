@@ -14,7 +14,7 @@ abstraindo o aspecto em um ponto comum
 Não presente
 
 ## Método com muitas bifurcações/fluxos
-Não presente
+1. `repositories_controller#notify_push` (prezento)
 
 ## Método com muitos parâmetros
 Não presente
