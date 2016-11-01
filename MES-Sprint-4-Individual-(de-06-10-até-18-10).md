@@ -23,8 +23,8 @@
 * Leonardo: [5, 13]
 
 # Status
-* Concluídas: [7]
-* Pull Request aberto: [8, 4, 2, 10, 11, 1, 3]
+* Concluídas: [1, 2, 7]
+* Pull Request aberto: [8, 4, 10, 11, 3]
 * Faltam testes:
 * Em andamento: [5, 9, 12, 13]
 * Abortadas: [6]
