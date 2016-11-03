@@ -23,8 +23,10 @@ Não presente
 Não presente
 
 ## Método invejoso
+Não presente
 
 ## Método dispersamente acoplado
+Não presente
 
 ## Classe pouco coesa
 Não presente
