@@ -19,12 +19,12 @@
 * Wilton: [4, 2]
 * Marcos: [9, 3, 11]
 * Matheus: [7, 1]
-* Jônnatas: [6, 10, 12]
-* Leonardo: [5, 13]
+* Jônnatas: [5, 10, 12]
+* Leonardo: [6, 13]
 
 # Status
 * Concluídas: [1, 2, 7]
-* Pull Request aberto: [8, 4, 10, 11, 3]
+* Pull Request aberto: [8, 4, 10, 11, 3, 6]
 * Faltam testes:
 * Em andamento: [5, 9, 12, 13]
-* Abortadas: [6]
+* Abortadas: []
