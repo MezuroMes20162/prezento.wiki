@@ -24,7 +24,7 @@
 
 # Status
 * Concluídas: [1, 2, 7]
-* Pull Request aberto: [8, 4, 10, 11, 3, 6]
+* Pull Request aberto: [8, 4, 10, 11, 3]
+* Pull Request fechado: [6](https://github.com/mezuro/prezento/pull/389)
 * Faltam testes: -
 * Em andamento: [5, 9, 12, 13]
-* Abortadas: -
