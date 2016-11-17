@@ -30,3 +30,10 @@ Não presente
 
 ## Classe pouco coesa
 Não presente
+
+## Issues Planejadas
+1. Nav bar changes suggestions (#366)
+2. Nav bar changes suggestions (#390)
+3. Replace webrick by puma (#383)
+4. Clean Code (set_metric_configuration e set_kalibro_range da Classe KalibroRangesController (Módulo KalibroConfigurations))
+5. SCM Reference (Para repositórios Git - #205 (KalibroProcessor))
