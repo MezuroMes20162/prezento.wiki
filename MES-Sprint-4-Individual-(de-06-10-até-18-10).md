@@ -23,6 +23,5 @@
 * Leonardo: [6, 13]
 
 # Status
-* Concluídas: [1, 2, 5, 7]
-* Pull Request aberto: [8, 10, 11, 3, 13]
-* Em andamento: [9, 12]
+* Concluídas: [1, 2, 5, 7, 10]
+* Pull Request aberto: [8, 11, 3, 13]
