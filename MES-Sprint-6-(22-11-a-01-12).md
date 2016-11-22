@@ -1,3 +1,5 @@
+[//]: # (LINK ÚTIL: http://williamdurand.fr/2013/07/30/from-stupid-to-solid-code/)
+
 # Candidatos à Refatoração (Princípios SOLID)
 
 ## Princípio da Responsabilidade Única
