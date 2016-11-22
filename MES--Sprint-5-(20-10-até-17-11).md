@@ -33,7 +33,7 @@ Não presente
 
 # Issues Planejadas
 1. Nav bar changes suggestions (#366) - Prezento (Leonardo e Jonnatas)
-2. Nav bar changes suggestions (#390) - Prezento (Leonardo e Jonnatas)
+2. Remove 'back' buttons (#390) - Prezento (Leonardo)
 3. Replace webrick by puma (#383) - Prezento (Matheus e Wilton)
 4. Clean Code (set_metric_configuration e set_kalibro_range da Classe KalibroRangesController (Módulo KalibroConfigurations)) (Matheus e Wilton)
 
