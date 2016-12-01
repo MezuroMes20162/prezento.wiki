@@ -8,7 +8,7 @@
 
 Status: Não concluída/Em andamento
 
-- Wilton e Matheus: Issue #205 do Prezento
+- Wilton e Matheus: Issue #205 do Kalibro_Processor
 
 Status: Não concluída/Em andamento
 
